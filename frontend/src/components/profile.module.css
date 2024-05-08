@@ -1,0 +1,84 @@
+.imageContainer {
+  margin: 50px;
+  position: relative;
+  width: 40%;
+  height: auto;
+}
+
+.cardImg {
+  border-radius: 100rem;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+  transition: filter 0.3s ease;
+  display: inline;
+  width: 100%;
+  height: auto;
+}
+
+/*
+.overlay {
+  position: relative;
+  color: white;
+
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  text-align: center;
+  width: 20%;
+  height: auto;
+  display: inline-block;
+  font-size: 1rem;
+  cursor: pointer;
+  overflow: hidden;
+  &:before {
+    content: "";
+    filter: blur(1px);
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: -1;
+  }
+}
+
+h4 {
+  position: relative;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+*/
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 35%);
+  width: 35%;
+  height: auto;
+  padding: 0.7rem 1.2rem;
+  text-align: center;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: bolder;
+  color: aliceblue;
+  background-color: rgba(17, 12, 46, 0.15);
+  border-radius: 20%;
+  filter: drop-shadow(rgb(190, 190, 190) 0rem 0rem 10px);
+}
+
+.cardImg:hover {
+  filter: blur(5px);
+}
+
+.imageContainer:hover .cardImg {
+  filter: blur(5px);
+}
+
+.cardImg:hover .overlay {
+  opacity: 1;
+}
